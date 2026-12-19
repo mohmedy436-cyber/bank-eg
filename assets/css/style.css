@@ -508,7 +508,8 @@ body.page-app { background: var(--c-paper); }
   .navtoggle:checked ~ .app .side { transform: none; }
   .appbar { padding: 0 18px; gap: 12px; height: 58px; }
   .appbar__burger { display: block; }
-  .crumbs { font-size: 11.5px; }
+  .crumbs { font-size: 11.5px; white-space: nowrap; }
+  .crumbs__root, .crumbs__sep { display: none; }
   .appbar__right .pill--secure span { display: none; }
   .user { padding-left: 10px; }
   .user__text { display: none; }
