@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Recent transactions | BANK EG</title>
+<meta name="description" content="Your recent activity.">
+<meta name="theme-color" content="#6d1526">
+<style id="palette">:root{
+  --c-ink: #2b1418;
+  --c-ink-soft: #574347;
+  --c-muted: #8a767a;
+  --c-paper: #fbf7ee;
+  --c-cream: #f4efe2;
+  --c-sand: #ece4d4;
+  --c-line: #e2d7c4;
+  --c-accent: #6d1526;
+  --c-accent-deep: #4c0f1c;
+  --c-accent-soft: #f0dde0;
+  --c-gold: #a9854c;
+  --c-white: #ffffff;
+}</style>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="page-app">
+<input type="checkbox" id="sidenav" class="navtoggle" aria-hidden="true">
+<div class="app">
+  <aside class="side">
+    <a class="brand brand--side" href="index.html">
+      <span class="brand__mark"><svg class="logo-mark" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="16" cy="16" r="13.2"/><path d="M10 13.5 16 10l6 3.5"/><path d="M11.5 15v6.5M16 15v6.5M20.5 15v6.5"/><path d="M9.5 23.5h13"/></svg></span>
+      <span class="brand__text"><span class="brand__name">BANK EG</span><span class="brand__sub">PRIVATE · DIGITAL · EGYPTIAN</span></span>
+    </a>
+    <p class="side__label">Your bank</p>
+    <nav class="side__nav" aria-label="Bank">
+      <a class="is-active" href="transactions.html"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg><span>Overview</span></a>
+      <a href="services.html"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h13l-3-3"/><path d="M20 16H7l3 3"/></svg><span>Transfers</span></a>
+      <a href="services.html"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6"/></svg><span>Payments</span></a>
+      <a href="transactions.html"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"/></svg><span>Transactions</span><em class="side__badge">8</em></a>
+      <a href="cards.html"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5.5" width="19" height="13" rx="2.5"/><path d="M2.5 10h19"/><path d="M6 15h4"/></svg><span>My cards</span></a>
+      <a href="settings.html"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3.2"/><path d="M12 3.5v2.2M12 18.3v2.2M4.9 7.6l1.9 1.1M17.2 15.3l1.9 1.1M4.9 16.4l1.9-1.1M17.2 8.7l1.9-1.1"/></svg><span>Settings</span></a>
+    </nav>
+    <div class="side__help">
+      <span class="side__help-icon"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6.5" y="2.5" width="11" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg></span>
+      <p class="side__help-title">Here to help</p>
+      <p class="side__help-text">Our team is one tap away.</p>
+      <a class="side__help-link" href="contact.html">Get in touch <svg class="i i--arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M12 6l6 6-6 6"/></svg></a>
+    </div>
+    <a class="side__out" href="index.html"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h4a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-4"/><path d="M10 8l-4 4 4 4"/><path d="M6 12h9"/></svg><span>Sign out</span></a>
+  </aside>
+
+  <div class="app__main">
+    <header class="appbar">
+      <label for="sidenav" class="appbar__burger" aria-label="Menu"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></label>
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <a href="index.html">Personal banking</a><span class="crumbs__sep">/</span><span>My account</span>
+      </nav>
+      <div class="appbar__right">
+        <span class="pill pill--secure"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10" width="16" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg><span>Secure session</span></span>
+        <span class="appbar__bell"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 16V11a5.5 5.5 0 0 1 11 0v5l1.5 2h-14z"/><path d="M10 19.5a2 2 0 0 0 4 0"/></svg><i></i></span>
+        <span class="user">
+          <i class="user__av">AS</i>
+          <span class="user__text"><strong>Amr Shady</strong><span>Personal account</span></span>
+          <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+        </span>
+      </div>
+    </header>
+    <div class="demobar">
+      <span class="demobar__dot"></span>
+      <strong>Simulated banking</strong>
+      <span>All balances and transactions are sample data</span>
+      <span class="demobar__tag">Demo</span>
+    </div>
+    <main class="app__body" id="main">
+
+<section class="app-head app-head--row">
+  <div>
+    <p class="kicker"><span class="kicker__dot"></span>Your activity</p>
+    <h1 class="h1">Recent transactions</h1>
+  </div>
+  <a class="link-arrow" href="#all">View all <svg class="i i--arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M12 6l6 6-6 6"/></svg></a>
+</section>
+
+<section class="panel panel--list">
+  <ul class="txn">
+<li><span class="txn__icon txn__icon--in">&darr;</span><div class="txn__main"><strong>Salary - Nile Technologies</strong><span>Income &middot; 02 Dec 2026</span></div><span class="status">Completed</span><span class="txn__amt txn__amt--in">+EGP 42,500.00</span><span class="txn__menu"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5.5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="18.5" cy="12" r="1.3"/></svg></span></li><li><span class="txn__icon">&uarr;</span><div class="txn__main"><strong>Villa Market</strong><span>Shopping &middot; 01 Dec 2026</span></div><span class="status">Completed</span><span class="txn__amt">-EGP 1,245.50</span><span class="txn__menu"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5.5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="18.5" cy="12" r="1.3"/></svg></span></li><li><span class="txn__icon">&uarr;</span><div class="txn__main"><strong>Monthly rent</strong><span>Transfer &middot; 29 Nov 2026</span></div><span class="status">Completed</span><span class="txn__amt">-EGP 9,500.00</span><span class="txn__menu"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5.5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="18.5" cy="12" r="1.3"/></svg></span></li><li><span class="txn__icon">&uarr;</span><div class="txn__main"><strong>Electricity bill</strong><span>Utilities &middot; 27 Nov 2026</span></div><span class="status">Completed</span><span class="txn__amt">-EGP 680.00</span><span class="txn__menu"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5.5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="18.5" cy="12" r="1.3"/></svg></span></li><li><span class="txn__icon">&uarr;</span><div class="txn__main"><strong>Coffee Lab</strong><span>Dining &middot; 25 Nov 2026</span></div><span class="status">Completed</span><span class="txn__amt">-EGP 185.00</span><span class="txn__menu"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5.5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="18.5" cy="12" r="1.3"/></svg></span></li>
+  </ul>
+</section>
+
+<div class="app-cards">
+  <article class="promo">
+    <span class="promo__icon"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6.3 6.3l2.8 2.8M14.9 14.9l2.8 2.8M17.7 6.3l-2.8 2.8M9.1 14.9l-2.8 2.8"/></svg></span>
+    <p class="kicker">A little more clarity</p>
+    <h2 class="h3">Know where it goes.</h2>
+    <p>Review your recent activity and keep your monthly plans in view.</p>
+    <a class="link-arrow" href="services.html">Review spending <svg class="i i--arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M12 6l6 6-6 6"/></svg></a>
+  </article>
+  <article class="protect">
+    <span class="protect__icon"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v6c0 4.2-2.9 7.6-7 9-4.1-1.4-7-4.8-7-9V6z"/><path d="m8.8 12 2.2 2.2 4.2-4.4"/></svg></span>
+    <div><strong>Your account is protected</strong><span>Last checked just now</span></div>
+    <span class="protect__ok"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg></span>
+  </article>
+</div>
+
+    </main>
+  </div>
+</div>
+</body>
+</html>
